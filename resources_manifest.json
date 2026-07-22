@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-21",
+  "resources": [
+    {
+      "id": "spiritual_development",
+      "type": "section",
+      "title": "Spiritual Development",
+      "subtitle": "Guided path for spiritual growth",
+      "icon": "spa",
+      "color": "#347559",
+      "order": 1,
+      "enabled": true,
+      "children": [
+        {
+          "id": "intro_to_spiritual_development",
+          "type": "markdown",
+          "title": "Introduction to Spiritual Development",
+          "subtitle": "Watch the introductory video",
+          "icon": "play_circle_outline",
+          "color": "#347559",
+          "order": 1,
+          "enabled": true,
+          "contentUrl": "content/spiritual-development/intro-to-spiritual-development.md"
+        },
+        {
+          "id": "spiritual_development_summary",
+          "type": "expandable_content",
+          "title": "Spiritual Development Summary",
+          "subtitle": "Key ingredients and the daily routine",
+          "icon": "auto_stories",
+          "color": "#347559",
+          "order": 2,
+          "enabled": true,
+          "contentUrl": "content/spiritual-development/spiritual-development-summary.md"
+        },
+        {
+          "id": "why_refined_heart",
+          "type": "markdown",
+          "title": "Why Refined Heart?",
+          "subtitle": "How Refined Heart supports your journey",
+          "icon": "favorite_border",
+          "color": "#B03A2E",
+          "order": 3,
+          "enabled": true,
+          "contentUrl": "content/spiritual-development/why-refined-heart.md"
+        },
+        {
+          "id": "curated_classroom",
+          "type": "native",
+          "screen": "spiritual_curated_classroom",
+          "title": "Curated Classroom",
+          "subtitle": "6 guided tracks for spiritual growth",
+          "icon": "school_outlined",
+          "color": "#4171A6",
+          "order": 4,
+          "enabled": true
+        },
+        {
+          "id": "daily_routine_tracker",
+          "type": "native",
+          "screen": "daily_routine",
+          "title": "Daily Routine Tracker",
+          "subtitle": "Track your spiritual practices",
+          "icon": "auto_awesome",
+          "color": "#347559",
+          "order": 5,
+          "enabled": true
+        },
+        {
+          "id": "dhikr_documents",
+          "type": "folder",
+          "folderName": "Dhikr",
+          "title": "Dhikr Documents",
+          "subtitle": "Supplications and remembrance guides",
+          "icon": "menu_book",
+          "color": "#9C27B0",
+          "order": 6,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "umrah",
+      "type": "section",
+      "title": "Umrah",
+      "subtitle": "Preparatory guide",
+      "icon": "mosque",
+      "color": "#4171A6",
+      "order": 2,
+      "enabled": true,
+      "children": [
+        {
+          "id": "umrah_overview",
+          "type": "markdown",
+          "title": "Umrah Guide",
+          "subtitle": "Prepare for the blessed journey",
+          "icon": "mosque",
+          "color": "#4171A6",
+          "order": 1,
+          "enabled": true,
+          "contentUrl": "content/umrah/overview.md"
+        },
+        {
+          "id": "umrah_classroom",
+          "type": "video_playlist",
+          "playlist": "Umrah Classroom",
+          "title": "Umrah Classroom",
+          "subtitle": "Video seminars and teachings",
+          "icon": "play_arrow",
+          "color": "#347559",
+          "order": 2,
+          "enabled": true
+        },
+        {
+          "id": "preparatory_curriculum",
+          "type": "section",
+          "title": "Preparatory Curriculum",
+          "subtitle": "Weekly preparation courses",
+          "icon": "school",
+          "color": "#4171A6",
+          "order": 3,
+          "enabled": true,
+          "children": [
+            {
+              "id": "curriculum_overview",
+              "type": "pdf",
+              "title": "Curriculum Overview",
+              "subtitle": "Overview of the Umrah preparation curriculum",
+              "icon": "picture_as_pdf",
+              "color": "#4171A6",
+              "order": 1,
+              "enabled": true,
+              "url": "https://d9lhf66bvonin.cloudfront.net/Umrah/Curriculum%20Overview.pdf",
+              "deepLinkFilePath": "Umrah/Curriculum Overview.pdf"
+            },
+            {
+              "id": "week_1",
+              "type": "markdown",
+              "title": "Week 1",
+              "subtitle": "Preparation module",
+              "icon": "calendar_today",
+              "color": "#4171A6",
+              "order": 2,
+              "enabled": true,
+              "contentUrl": "content/umrah/curriculum/week-1.md",
+              "tracking": {
+                "enabled": true,
+                "scope": "umrah_curriculum",
+                "completionKey": "umrah_week_1",
+                "mode": "section_checklist",
+                "items": [
+                  { "id": "intro_what_is_umrah", "label": "Intro / What is Umrah?" },
+                  { "id": "preparing_for_the_journey", "label": "Preparing for the Journey" },
+                  { "id": "sanctity_of_the_haramayn", "label": "The Sanctity Of The Haramayn" },
+                  { "id": "placing_black_stone_history_kabah", "label": "Placing of the Black Stone and History of the Kabah (Ep 23)" },
+                  { "id": "messenger_performs_umrah", "label": "The Messenger Performs Umrah (Ep 148)" },
+                  { "id": "goal_setting", "label": "Goal Setting" },
+                  { "id": "week_1_quiz", "label": "Week 1 Quiz" }
+                ]
+              }
+            },
+            {
+              "id": "week_2",
+              "type": "markdown",
+              "title": "Week 2",
+              "subtitle": "Preparation module",
+              "icon": "calendar_today",
+              "color": "#4171A6",
+              "order": 3,
+              "enabled": true,
+              "contentUrl": "content/umrah/curriculum/week-2.md",
+              "tracking": {
+                "enabled": true,
+                "scope": "umrah_curriculum",
+                "completionKey": "umrah_week_2",
+                "mode": "section_checklist",
+                "items": [
+                  { "id": "journey_begins_video", "label": "The Journey Begins" },
+                  { "id": "entering_into_ihram", "label": "Entering into Ihram" },
+                  { "id": "arrival", "label": "Arrival" },
+                  { "id": "journey_to_the_haramayn", "label": "The Journey To The Haramayn" },
+                  { "id": "farewell_hajj_tawaf", "label": "The Farewell Hajj – The Tawaf of The Messenger (Ep 186)" },
+                  { "id": "farewell_hajj_departure", "label": "The Farewell Hajj – Preparation & Departure (Ep 187)" },
+                  { "id": "journey_begins_journaling", "label": "Journey Begins" },
+                  { "id": "entering_ihram_journaling", "label": "Entering Ihram" },
+                  { "id": "entering_haram", "label": "Entering the Haram" },
+                  { "id": "sighting_kabah", "label": "Sighting the Ka'bah" },
+                  { "id": "istighfar_50", "label": "Istighfar x 50" },
+                  { "id": "salawat_50", "label": "Salawat x 50" },
+                  { "id": "quran_5_min", "label": "Quran x 5 min" },
+                  { "id": "week_2_quiz", "label": "Week 2 Quiz" }
+                ]
+              }
+            },
+            {
+              "id": "week_3",
+              "type": "markdown",
+              "title": "Week 3",
+              "subtitle": "Preparation module",
+              "icon": "calendar_today",
+              "color": "#4171A6",
+              "order": 4,
+              "enabled": true,
+              "contentUrl": "content/umrah/curriculum/week-3.md",
+              "tracking": {
+                "enabled": true,
+                "scope": "umrah_curriculum",
+                "completionKey": "umrah_week_3",
+                "mode": "section_checklist",
+                "items": [
+                  { "id": "tawaf", "label": "Tawaf" },
+                  { "id": "saee", "label": "Sa'ee" },
+                  { "id": "halaq_qasr", "label": "Halaq/Qasr" },
+                  { "id": "masjid_al_haraam_makkah", "label": "Masjid Al-Haraam & Makkah Mukarramah" },
+                  { "id": "seeking_purity_haramayn", "label": "Seeking Purity From The Haramayn" },
+                  { "id": "hudaybiyyah_part_1", "label": "The Treaty of Hudaybiyyah – Part 1 (Ep 139)" },
+                  { "id": "hudaybiyyah_part_2", "label": "The Treaty of Hudaybiyyah – Part 2 (Ep 140)" },
+                  { "id": "tawaf_saee_journaling", "label": "Tawaf and Sa'ee" },
+                  { "id": "ziyarah_1", "label": "Ziyarah (1)" },
+                  { "id": "hudaybiyyah_journaling", "label": "Hudaybiyyah" },
+                  { "id": "istighfar_100", "label": "Istighfar x 100" },
+                  { "id": "salawat_100", "label": "Salawat x 100" },
+                  { "id": "masjid_1", "label": "Masjid x 1 (or inc)" },
+                  { "id": "quran_5_min", "label": "Quran x 5 min" },
+                  { "id": "week_3_quiz", "label": "Week 3 Quiz" }
+                ]
+              }
+            },
+            {
+              "id": "week_4",
+              "type": "markdown",
+              "title": "Week 4",
+              "subtitle": "Preparation module",
+              "icon": "calendar_today",
+              "color": "#4171A6",
+              "order": 5,
+              "enabled": true,
+              "contentUrl": "content/umrah/curriculum/week-4.md",
+              "tracking": {
+                "enabled": true,
+                "scope": "umrah_curriculum",
+                "completionKey": "umrah_week_4",
+                "mode": "section_checklist",
+                "items": [
+                  { "id": "journey_to_madinah", "label": "Journey to Madinah" },
+                  { "id": "entering_masjid_nabawi", "label": "Entering Masjid Nabawi" },
+                  { "id": "in_front_of_rasulullah", "label": "In Front of Rasulullah ﷺ" },
+                  { "id": "expressing_love_haramayn", "label": "Expressing Love In The Haramayn" },
+                  { "id": "abu_ayyub_house", "label": "The House of Abu Ayyub Al-Ansari (Ep 80)" },
+                  { "id": "prophets_mosque_construction", "label": "The Construction of the Prophet’s Mosque (Ep 82)" },
+                  { "id": "journey_to_madinah_journaling", "label": "Journey to Madinah" },
+                  { "id": "rawdah", "label": "Rawdah" },
+                  { "id": "meeting_rasulullah", "label": "Meeting Rasulullah ﷺ" },
+                  { "id": "istighfar_100", "label": "Istighfar x 100" },
+                  { "id": "salawat_100", "label": "Salawat x 100" },
+                  { "id": "masjid_1", "label": "Masjid x 1 (or inc)" },
+                  { "id": "quran_10_min", "label": "Quran x 10 min" },
+                  { "id": "week_4_quiz", "label": "Week 4 Quiz" }
+                ]
+              }
+            },
+            {
+              "id": "week_5",
+              "type": "markdown",
+              "title": "Week 5",
+              "subtitle": "Preparation module",
+              "icon": "calendar_today",
+              "color": "#4171A6",
+              "order": 6,
+              "enabled": true,
+              "contentUrl": "content/umrah/curriculum/week-5.md",
+              "tracking": {
+                "enabled": true,
+                "scope": "umrah_curriculum",
+                "completionKey": "umrah_week_5",
+                "mode": "section_checklist",
+                "items": [
+                  { "id": "surrounding_masjid_nabawi_conclusion", "label": "Surrounding Masjid Nabawi & Conclusion" },
+                  { "id": "haramayn_focus_salah", "label": "The Haramayn's Focus On Salah" },
+                  { "id": "battle_of_uhud", "label": "The Battle of Uhud (Ep 110)" },
+                  { "id": "martyrs_of_uhud", "label": "The Martyrs of Uhud (Ep 114)" },
+                  { "id": "ziyarah_2", "label": "Ziyarah (2)" },
+                  { "id": "uhud_journaling", "label": "Uhud" },
+                  { "id": "ziyarah_3", "label": "Ziyarah (3)" },
+                  { "id": "baqee", "label": "Baqee" },
+                  { "id": "istighfar_100", "label": "Istighfar x 100" },
+                  { "id": "salawat_100", "label": "Salawat x 100" },
+                  { "id": "masjid_1", "label": "Masjid x 1 (or inc)" },
+                  { "id": "quran_15_min", "label": "Qur'an x 15 min" },
+                  { "id": "week_5_quiz", "label": "Week 5 Quiz" }
+                ]
+              }
+            },
+            {
+              "id": "week_6",
+              "type": "markdown",
+              "title": "Week 6",
+              "subtitle": "Preparation module",
+              "icon": "calendar_today",
+              "color": "#4171A6",
+              "order": 7,
+              "enabled": true,
+              "contentUrl": "content/umrah/curriculum/week-6.md",
+              "tracking": {
+                "enabled": true,
+                "scope": "umrah_curriculum",
+                "completionKey": "umrah_week_6",
+                "mode": "section_checklist",
+                "items": [
+                  { "id": "surrounding_masjid_nabawi_conclusion", "label": "Surrounding Masjid Nabawi & Conclusion" },
+                  { "id": "battle_of_trench_difficulties", "label": "The Difficulties of the Battle of the Trench (Ep 127)" },
+                  { "id": "prophets_arrival_quba", "label": "The Prophet’s Arrival in Quba (Ep 79)" },
+                  { "id": "ziyarah_4", "label": "Ziyarah (4)" },
+                  { "id": "khandaq", "label": "Khandaq" },
+                  { "id": "ziyarah_5", "label": "Ziyarah (5)" },
+                  { "id": "quba", "label": "Quba" },
+                  { "id": "madinah_farewell", "label": "Madinah Farewell" },
+                  { "id": "istighfar_100", "label": "Istighfar x 100" },
+                  { "id": "salawat_100", "label": "Salawat x 100" },
+                  { "id": "masjid_1", "label": "Masjid x 1 (or inc)" },
+                  { "id": "quran_15_min", "label": "Qur'an x 15 min" },
+                  { "id": "week_6_quiz", "label": "Week 6 Quiz" }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "umrah_companion",
+          "type": "pdf",
+          "title": "Umrah Companion",
+          "subtitle": "Complete pilgrimage guide",
+          "icon": "menu_book",
+          "color": "#9C27B0",
+          "order": 4,
+          "enabled": true,
+          "url": "https://d9lhf66bvonin.cloudfront.net/Umrah/Umrah%20Companion.pdf",
+          "deepLinkFilePath": "Umrah/Umrah Companion.pdf"
+        },
+        {
+          "id": "ziyarah_guides",
+          "type": "native",
+          "screen": "ziyarah_guides",
+          "title": "Ziyarah Guides",
+          "subtitle": "Sacred site visiting guides",
+          "icon": "place",
+          "color": "#E91E63",
+          "order": 5,
+          "enabled": true
+        },
+        {
+          "id": "conceptual_guides",
+          "type": "folder",
+          "folderName": "Umrah-Conceptual",
+          "title": "Conceptual Guides",
+          "subtitle": "Spiritual meanings and concepts",
+          "icon": "psychology",
+          "color": "#FF9800",
+          "order": 6,
+          "enabled": true,
+          "useUmrahGuides": true
+        },
+        {
+          "id": "how_to_guides",
+          "type": "folder",
+          "folderName": "Umrah-How-To",
+          "title": "How-To Guides",
+          "subtitle": "Practical guides for your journey",
+          "icon": "help_outline",
+          "color": "#FF5722",
+          "order": 7,
+          "enabled": true,
+          "useUmrahGuides": true
+        },
+        {
+          "id": "kids_activity_book",
+          "type": "pdf",
+          "title": "Kids Activity Book",
+          "subtitle": "Fun activities for children",
+          "icon": "book",
+          "color": "#FFCC00",
+          "order": 8,
+          "enabled": true,
+          "url": "https://d9lhf66bvonin.cloudfront.net/Umrah-Kids/Kids%20Activity%20Book.pdf",
+          "deepLinkFilePath": "Umrah-Kids/Kids Activity Book.pdf"
+        }
+      ]
+    }
+  ]
+}
